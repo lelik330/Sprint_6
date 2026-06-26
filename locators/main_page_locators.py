@@ -7,7 +7,7 @@ class MainPageLocators:
 
     TOP_ORDER_BUTTON = (By.XPATH,"//div[contains(@class,'Header_Nav')]//button[text()='Заказать']")
 
-    BOTTOM_ORDER_BUTTON = (By.XPATH,"//div[contains(@class,'Home_FinishButton')]//button[text()='Заказать']")
+    BUTTON_ORDER_BUTTON = (By.XPATH,"//div[contains(@class,'Home_FinishButton')]//button[text()='Заказать']")
 
     YANDEX_LOGO = (By.CLASS_NAME,"Header_LogoYandex__3TSOI")
 
